@@ -9,10 +9,10 @@ A média diária de gastos no fim de semana é diferente da dos dias úteis?
 `pip install pandas scipy matplotlib` e depois `python analise.py`
 
 ## O que eu fiz
-_Escreva com suas palavras (3 a 5 linhas)._
+Usei Python para somar os gastos de cada dia, comparei a média dos dias úteis com a do fim de semana com um teste t e criei um gráfico de barras.
 
 ## Resultado
-_Uma frase com o número que responde à pergunta._
+O gasto médio foi de R$ 127,84 no fim de semana e R$ 112,00 nos dias úteis (p = 0,39). Não há evidência suficiente de diferença.
 
-## Imagem
-_Salve como `grafico.png` nesta pasta e troque esta linha por `![gráfico](grafico.png)`._
+## Gráfico
+![gráfico](grafico.png)
